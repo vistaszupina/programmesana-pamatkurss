@@ -6,13 +6,13 @@
 4. Programma hp daudzumu dala ar jaudu
 # Izvade
 5. Programma izvada spēlētāja vārdu un pretinieka atlikušo hp
-# tabula
+# Tabula
 | **Mainīgā vārds** | **Datu tips** | **Ko glabā** |
 | ----------------- | ------------- | ------------ |
-| speletaja_vards | str | spēlētāja vārds |
 | pretinieka_hp | int | pretinieka sākotnējais hp |
 | uzbrukuma_jauda | int | uzbrukuma jauda |
 | atlikusais_hp | float | atlikušais pretinieka hp |
-
+**Formula:**
+atlikusais_hp = pretinieka_hp / uzbrukuma_jauda
 
 
