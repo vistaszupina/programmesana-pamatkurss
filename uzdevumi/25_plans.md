@@ -12,6 +12,7 @@
 | pretinieka_hp | int | pretinieka sākotnējais hp |
 | uzbrukuma_jauda | int | uzbrukuma jauda |
 | atlikusais_hp | float | atlikušais pretinieka hp |
+
 **Formula:**
 atlikusais_hp = pretinieka_hp / uzbrukuma_jauda
 
