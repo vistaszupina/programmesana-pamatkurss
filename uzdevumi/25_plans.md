@@ -16,4 +16,6 @@
 **Formula:**
 atlikusais_hp = pretinieka_hp / uzbrukuma_jauda
 
-
+4/2=2
+100/4=25
+282/5=56,4
